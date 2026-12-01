@@ -1,3 +1,6 @@
 [submodule "external/EASTL"]
 	path = external/EASTL
 	url = https://github.com/LuisaGroup/EASTL
+[submodule "external/lodepng"]
+	path = external/lodepng
+	url = https://github.com/lvandeve/lodepng
